@@ -48,16 +48,19 @@ Content-Type: application/json
         "keywordName": "아웃풋",
         "tasks": [
             {
+                "taskId": 1,
                 "title": "task1",
                 "date": "2021-01-03T00:00:00.000Z",
                 "satisfaction": 5
             },
             {
+                "taskId": 2,
                 "title": "task2",
                 "date": "2021-01-03T00:00:00.000Z",
                 "satisfaction": 3
             },
             {
+                "taskId": 8,
                 "title": "IT 기술에 관한 아티클 정리하기 ",
                 "date": "2021-01-03T00:00:00.000Z",
                 "satisfaction": 3
