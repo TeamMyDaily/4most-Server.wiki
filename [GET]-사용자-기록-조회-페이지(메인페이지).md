@@ -1,0 +1,103 @@
+| 메소드 | 경로               | 짧은 설명                    |
+| ------ | ------------------ | ---------------------------- |
+| GET   | /tasks | 사용자별 등록한 키워드들에 대한 기록을 조회할 수 있는 메인페이지입니다. |
+
+## 뷰 캡처
+
+![](https://github.com/TeamMyDaily/4most-Server/blob/dev/public/img/views/%EB%82%98%EC%9D%98%EA%B8%B0%EB%A1%9D_Main.png)
+
+
+
+## 요청 헤더
+
+```http
+Content-Type: application/json
+```
+
+| key  | 설명             | 타입   | 비고     |
+| ---- | ---------------- | ------ | -------- |
+| jwt  | 사용자 인증 토큰 | String | not Null |
+
+## 응답 바디
+
+### 성공
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "테스크 전체 조회 성공",
+    "data": [
+        {
+            "priority": 1,
+            "name": "아웃풋",
+            "tasks": [
+                {
+                    "title": "IT 기술에 관한 아티클 정리하기",
+                },
+                {
+                    "title": "글감 수집하기",
+                },
+                {
+                    "title": "아티클 5개 이상 읽기",
+                },
+                {
+                    "title": "브런치 개설 하기",
+                },
+            ]
+        },
+        {
+            "priority": 2,
+            "name": "열정",
+            "tasks": [
+                {
+                    "title": "IT 기술에 관한 아티클 정리하기,
+                }
+            ]
+        },
+        {
+            "priority": 3,
+            "name": "선한영향력",
+            "tasks": []
+        },
+        {
+            "priority": 4,
+            "name": "경청",
+            "tasks": [
+                {
+                    "title": "IT 기술에 관한 아티클 정리하기",
+                },
+                {
+                    "title": "글감 수집하기",
+                },
+                {
+                    "title": "아티클 5개 이상 읽기",
+                }
+
+            ]
+        }
+    ]
+}
+```
+
+### 실패
+
+- 입력값에 NULL VALUE
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+```
+
+- 서버 내부 에러
+
+```json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 에러"
+}
+```
