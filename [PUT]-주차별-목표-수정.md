@@ -21,7 +21,7 @@ Content-Type: application/json
 
 | key            | 설명                                             | 타입   | 형식 | 예시 |
 | -------------- | ------------------------------------------------ | ------ | ---- | ---- |
-| totalKeywordId | 해당 주차의 키워드 중 원하는 것의 totalKeywordId | String | 숫자 | 1    |
+| goal | 수정하고자 하는 목표 내용 | String | -|-|
 
 ```json
 {
