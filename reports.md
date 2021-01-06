@@ -4,6 +4,10 @@
 | ------ | -------- | ------------------------------------------------------------ |
 | GET    | /reports | 리포트 뷰의 주차별 데이터(키워드, 목표, 하루 기록)를 가져옵니다. |
 
+## 뷰 캡쳐
+
+<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%8F%89%EA%B0%80%20%EB%B0%8F%20%ED%9A%8C%EA%B3%A0_%ED%8F%89%EA%B0%80.jpg?raw=true" width="20%">
+
 ## 요청 헤더
 
 ```http
