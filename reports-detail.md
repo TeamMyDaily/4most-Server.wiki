@@ -46,22 +46,24 @@ Content-Type: application/json
     "message": "리포트 > 키워드별 조회 성공",
     "data": {
         "keywordName": "아웃풋",
+        "goal": "블로그 포스팅 1개",
+        "isGoalCompleted": 1,
         "tasks": [
             {
                 "taskId": 1,
-                "title": "task1",
+                "title": "글감 수집하기",
                 "date": "2021-01-03T00:00:00.000Z",
                 "satisfaction": 5
             },
             {
                 "taskId": 2,
-                "title": "task2",
+                "title": "IT 기술에 관한 아티클 정리하기",
                 "date": "2021-01-03T00:00:00.000Z",
                 "satisfaction": 3
             },
             {
                 "taskId": 8,
-                "title": "IT 기술에 관한 아티클 정리하기 ",
+                "title": "아티클 리뷰하기",
                 "date": "2021-01-03T00:00:00.000Z",
                 "satisfaction": 3
             }
