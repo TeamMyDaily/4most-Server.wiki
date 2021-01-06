@@ -4,8 +4,7 @@
 | POST   | /keywords | 사용자가 선택한 키워드들을 DB에 저장합니다. |
 
 ## 뷰 캡처
-
-![](https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%ED%82%A4%EC%9B%8C%EB%93%9C%EC%84%A0%ED%83%9D.png)
+<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%ED%82%A4%EC%9B%8C%EB%93%9C%EC%84%A0%ED%83%9D.png?raw=true" width="20%">
 
 ## 요청 헤더
 
