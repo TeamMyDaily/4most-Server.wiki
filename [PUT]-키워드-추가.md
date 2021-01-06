@@ -5,9 +5,7 @@
 
 ## 뷰 캡처
 
-![](https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%EC%B6%94%EA%B0%80.png)
-
-
+<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%EC%B6%94%EA%B0%80.png?raw=true" width="20%">
 
 ## 요청 헤더
 
@@ -27,7 +25,7 @@ Content-Type: application/json
 
 ```json
 {
-    "name": "감동"
+    "name": "멋"
 }
 ```
 
@@ -43,7 +41,7 @@ Content-Type: application/json
     "success": true,
     "message": "키워드 추가 완료",
     "data": {
-        "keyword": "감동"
+        "keyword": "멋"
     }
 }
 ```
