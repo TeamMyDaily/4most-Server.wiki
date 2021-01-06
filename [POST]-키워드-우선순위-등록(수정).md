@@ -1,12 +1,12 @@
 
 | 메소드 | 경로               | 짧은 설명                    |
 | ------ | ------------------ | ---------------------------- |
-| POST   | /keywords/priority | 키워드 우선순위를 등록합니다. |
+| POST   | /keywords/priority | 키워드 우선순위를 등록(수정)합니다. |
 
 ## 뷰 캡처
 
-![](https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%20%EC%84%A4%EC%A0%95.png)
-
+<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%20%EC%84%A4%EC%A0%95.png" width="20%">
+<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C%EC%88%98%EC%A0%95GET.jpg?raw=true" width="20%">
 
 
 ## 요청 헤더
