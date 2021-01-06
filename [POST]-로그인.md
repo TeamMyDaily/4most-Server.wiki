@@ -14,6 +14,11 @@ Content-Type: application/json
 
 ## 요청 바디
 
+| key      | 설명                                                         | 타입    |
+| -------- | ------------------------------------------------------------ | ------- |
+| email | 사용자 이메일 | String    |
+| password     | 사용자 비밀번호                                                  | String  |
+
 ```json
 {
     "email": "4most201226@gmail.com",
