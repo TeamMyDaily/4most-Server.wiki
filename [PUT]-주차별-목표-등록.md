@@ -38,7 +38,6 @@ Content-Type: application/json
 
 ```json
 {
-{
     "status": 200,
     "success": true,
     "message": "목표 추가 성공",
