@@ -4,7 +4,7 @@
 
 ## 뷰 캡쳐
 
-![](https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.png)
+<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.png?raw=true" width="20%">
 
 ## 요청 헤더
 
