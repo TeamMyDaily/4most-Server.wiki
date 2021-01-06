@@ -23,10 +23,10 @@ Content-Type: application/json
 | key            | 설명                                             | 타입   |형식     | 예시       |
 | -------------- | ------------------------------------------------ | ------ |-------- | ---------- |
 | totalKeywordId | 기록을 등록하고자 하는 키워드의 totalKeywordId | String | 숫자 | 2021-01-03 |
-| title | 기록 제목 | String |-|
-| detail | 기록에 대한 상세 설명 | String |-|
-| satisfaction | 해당 주차의 키워드 중 원하는 것의 totalKeywordId | String |-|
-| date | 해당 주차의 키워드 중 원하는 것의 totalKeywordId | String |-|
+| title | 기록 제목 | String |-|-|
+| detail | 기록에 대한 상세 설명 | String |-|-|
+| satisfaction | 해당 주차의 키워드 중 원하는 것의 totalKeywordId | String |-|-|
+| date | 해당 주차의 키워드 중 원하는 것의 totalKeywordId | String |-|-|
 
 ```json
 {
