@@ -18,12 +18,6 @@ Content-Type: application/json
 | jwt  | 사용자 인증 토큰 | String | not Null |
 
 
-```json
-{
-    "totalKeywordId": "1",
-    "goal" : "열정가득하게 참여하기"
-} 
-```
 ## 응답 바디
 
 ### 성공
