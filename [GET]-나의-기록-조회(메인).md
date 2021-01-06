@@ -4,9 +4,7 @@
 
 ## 뷰 캡처
 
-![](https://github.com/TeamMyDaily/4most-Server/blob/dev/public/img/views/%EB%82%98%EC%9D%98%EA%B8%B0%EB%A1%9D_Main.png)
-
-
+<img src="https://github.com/TeamMyDaily/4most-Server/blob/dev/public/img/views/%EB%82%98%EC%9D%98%EA%B8%B0%EB%A1%9D_Main.png?raw=true" width="20%">
 
 ## 요청 헤더
 
