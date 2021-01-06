@@ -1,0 +1,72 @@
+| 메소드 | 경로     | 짧은 설명                                                    |
+| ------ | -------- | ------------------------------------------------------------ |
+| POST    | /users/signup | 사용자가 입력한 정보로 회원가입을 진행합니다. |
+
+## 뷰 캡쳐
+
+![](https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.png)
+
+## 요청 헤더
+
+```http
+Content-Type: application/json
+```
+
+## 요청 바디
+
+```json
+{
+    "email": "hongildong@gmail.com",
+    "password": "1234",
+    "passwordConfirm": "1234",
+    "userName": "홍길동"
+}
+```
+## 응답 바디
+
+### 성공
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "회원가입성공",
+    "data": {
+        "email": "hongildong@gmail.com",
+        "userName": "홍길동"
+    }
+}
+```
+
+### 실패
+
+- 입력값에 NULL VALUE
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다."
+}
+```
+
+- 이메일 중복
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "이미 존재하는 이메일 입니다."
+}
+```
+
+
+- 서버 내부 에러
+
+```json
+{
+    "status": 500,
+    "success": false,
+    "message": "서버 내부 에러"
+}
+```
