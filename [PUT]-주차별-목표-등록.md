@@ -6,6 +6,7 @@
 ## 뷰 캡처
 
 <img src="https://github.com/TeamMyDaily/4most-Server/blob/dev/public/img/views/%EB%AA%A9%ED%91%9C%EC%84%A4%EC%A0%95_%EC%B5%9C%EC%B4%88%20%EC%84%A4%EC%A0%95%20.png?raw=true" width="20%">
+
 ## 요청 헤더
 
 ```http
