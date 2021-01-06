@@ -47,7 +47,7 @@ Content-Type: application/json
     "data": {
         "keywordName": "아웃풋",
         "goal": "블로그 포스팅 1개",
-        "isGoalCompleted": 1,
+        "isGoalCompleted": true,
         "tasks": [
             {
                 "taskId": 1,
