@@ -24,7 +24,7 @@ Content-Type: application/json
 
 | key  | 설명        | 타입   |
 | ---- | ----------- | ------ |
-| name | 키워드 이름 | String |
+| keywords | 삭제할 키워드들을 객체로 담고 있는 배열입니다. | String |
 
 ## 응답 바디
 
