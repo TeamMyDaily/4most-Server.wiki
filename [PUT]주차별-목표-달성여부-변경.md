@@ -41,7 +41,14 @@ Content-Type: application/json
     "message": "필요한 값이 없습니다."
 }
 ```
-
+- 변경되지 않은 경우
+```json
+{
+    "status": 304,
+    "success": false,
+    "message": "목표 달성여부 설정 실패"
+}
+```
 - 서버 내부 에러
 
 ```json
