@@ -16,7 +16,6 @@ Content-Type: application/json
 | ---- | ---------------- | ------ | -------- |
 | jwt  | 사용자 인증 토큰 | String | not Null |
 
-##요청 바디
 
 ## 요청 쿼리
 
