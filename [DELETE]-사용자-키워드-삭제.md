@@ -26,6 +26,11 @@ Content-Type: application/json
 | ---- | ----------- | ------ |
 | keywords | 삭제할 키워드들을 객체로 담고 있는 배열입니다. | String |
 
+```json
+{
+    "keywords": ["돈","PM"]
+}
+
 ## 응답 바디
 
 ### 성공
