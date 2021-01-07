@@ -41,41 +41,43 @@ Content-Type: application/json
     "status": 200,
     "success": true,
     "message": "목표 조회 성공",
-    "data": [
-        {
-            "totalKeywordId": 1,
-            "priority": 1,
-            "name": "아웃풋",
-            "weekGoalId": 1,
-            "weekGoal": "블로그에 1개이상 퍼블리싱 하기",
-            "isGoalCompleted": false
-        },
-        {
-            "totalKeywordId": 2,
-            "priority": 2,
-            "name": "열정",
-            "weekGoalId": 2,
-            "weekGoal": "유노유노 영상 1개 이상 시청하기",
-            "isGoalCompleted": false
-        },
-        {
-            "totalKeywordId": 3,
-            "priority": 3,
-            "name": "선한영향력",
-            "weekGoalId": 3,
-            "weekGoal": "거짓말 치지 않고 선하게 살기",
-            "isGoalCompleted": false
-        },
-        {
-            "totalKeywordId": 4,
-            "priority": 4,
-            "name": "건강",
-            "weekGoalId": 4,
-            "weekGoal": "PM님 말씀 하실때 가위춤 추지 않기",
-            "isGoalCompleted": false
-
-        }
-    ]
+    "data": {
+        "count": 4,
+        "keywords": [
+             {
+                "totalKeywordId": 1,
+                "priority": 1,
+                "name": "아웃풋",
+                "weekGoalId": 1,
+                "weekGoal": "블로그에 1개이상 퍼블리싱 하기",
+                "isGoalCompleted": false
+            },
+            {
+                "totalKeywordId": 2,
+                "priority": 2,
+                "name": "열정",
+                "weekGoalId": 2,
+                "weekGoal": "유노유노 영상 1개 이상 시청하기",
+                "isGoalCompleted": false
+            },
+            {
+                "totalKeywordId": 3,
+                "priority": 3,
+                "name": "선한영향력",
+                "weekGoalId": 3,
+                "weekGoal": "거짓말 치지 않고 선하게 살기",
+                "isGoalCompleted": false
+            },
+            {
+                "totalKeywordId": 4,
+                "priority": 4,
+                "name": "건강",
+                "weekGoalId": 4,
+                "weekGoal": "PM님 말씀 하실때 가위춤 추지 않기",
+               "isGoalCompleted": false
+            }
+        ]
+    }
 }
 ```
 ---
