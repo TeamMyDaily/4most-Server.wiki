@@ -11,7 +11,7 @@
 | POST   | [키워드 선택](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%84%A0%ED%83%9D) | 최예진 |○|
 | POST   | [키워드 추가]()                                              | 최예진 |○|
 | DELETE | [사용자 키워드 삭제](https://github.com/TeamMyDaily/4most-Server/wiki/%5BDELETE%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%82%AD%EC%A0%9C) | 윤가영 |○|
-| POST   | [키워드 우선순위 등록(수정)](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%A0%95%EC%9D%98-%EB%93%B1%EB%A1%9D) | 최예진 |○|
+| POST   | [키워드 우선순위 등록(수정)](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84-%EB%93%B1%EB%A1%9D(%EC%88%98%EC%A0%95)) | 최예진 |○|
 | POST   | [키워드 정의 등록](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%A0%95%EC%9D%98-%EB%93%B1%EB%A1%9D) | 최예진 |○|
 | GET    | [사용자 기록 조회 페이지 (Main)](https://github.com/TeamMyDaily/4most-Server/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C(%EB%A9%94%EC%9D%B8)) | 최예진 |○|
 | GET    | [주차별 목표 조회](https://github.com/TeamMyDaily/4most-Server/wiki/%5BGET%5D-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EB%AA%A9%ED%91%9C-%EC%A1%B0%ED%9A%8C) | 최예진 |○|
