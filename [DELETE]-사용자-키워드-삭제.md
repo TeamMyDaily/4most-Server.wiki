@@ -30,6 +30,7 @@ Content-Type: application/json
 {
     "keywords": ["돈","PM"]
 }
+```
 
 ## 응답 바디
 
