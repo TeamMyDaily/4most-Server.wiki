@@ -16,9 +16,8 @@
 | GET    | [나의 기록 조회(메인)](https://github.com/TeamMyDaily/4most-Server/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C(%EB%A9%94%EC%9D%B8)) | 최예진 |○|
 | GET    | [나의 기록 개별 조회](https://github.com/TeamMyDaily/4most-Server/wiki/%5BGET%5D-%EB%82%98%EC%9D%98-%EA%B8%B0%EB%A1%9D-%EA%B0%9C%EB%B3%84-%EC%A1%B0%ED%9A%8C) | 최예진 |○|
 | POST    | [나의 기록 추가](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EB%82%98%EC%9D%98-%EA%B8%B0%EB%A1%9D-%EC%B6%94%EA%B0%80) | 최예진 |○|
-| DELETE    | [나의 기록 삭제](htt
-| POST    | [나의 기록 추가](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EB%82%98%EC%9D%98-%EA%B8%B0%EB%A1%9D-%EC%B6%94%EA%B0%80) | 최예진 |○|
 | PUT    | [나의 기록 수정](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPUT%5D-%EB%82%98%EC%9D%98-%EA%B8%B0%EB%A1%9D-%EC%88%98%EC%A0%95) | 최예진 |○|
+| DELETE    | [나의 기록 삭제](https://github.com/TeamMyDaily/4most-Server/wiki/%5BDELETE%5D-%EB%82%98%EC%9D%98-%EA%B8%B0%EB%A1%9D-%EC%82%AD%EC%A0%9C)| 최예진 |○|
 | GET    | [주차별 목표 조회](https://github.com/TeamMyDaily/4most-Server/wiki/%5BGET%5D-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EB%AA%A9%ED%91%9C-%EC%A1%B0%ED%9A%8C) | 최예진 |○|
 | POST    | [주차별 목표 등록](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EB%AA%A9%ED%91%9C-%EB%93%B1%EB%A1%9D) | 최예진 |○|
 | PUT    | [주차별 목표 수정](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPUT%5D-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EB%AA%A9%ED%91%9C-%EC%88%98%EC%A0%95) | 최예진 |○|
