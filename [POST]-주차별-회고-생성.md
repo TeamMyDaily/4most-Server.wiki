@@ -25,9 +25,9 @@ Content-Type: application/json
 
 | key   | 설명                      | 타입   |
 | ----- | ------------------------- | ------ |
-| start | 해당 주차의 시작 날짜     | Number | 
-| end   | 해당 주차의 마지막 날짜   | Number| 
-| now   | 회고 등록 날짜            | Number |
+| start | 해당 주차의 시작 날짜     | long | 
+| end   | 해당 주차의 마지막 날짜   | long| 
+| now   | 회고 등록 날짜            | long |
 | good  | 이번 주의 잘한 점         | String |
 | bad   | 이번 주의 아쉬운 점       | String |
 | next  | 다음 주에 임하는 마음가짐 | String |
