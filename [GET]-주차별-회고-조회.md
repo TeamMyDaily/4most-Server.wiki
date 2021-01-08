@@ -25,8 +25,8 @@ Content-Type: application/json
 
 | key   | 설명                    | 타입   |
 | ----- | ----------------------- | ------ |
-| start | 해당 주차의 시작 날짜의 밀리초 변환 값   | Number |
-| end   | 해당 주차의 마지막 날짜의 밀리초 변환 값 | Number |
+| start | 해당 주차의 시작 날짜의 밀리초 변환 값   | Long |
+| end   | 해당 주차의 마지막 날짜의 밀리초 변환 값 | Long |
 
 
 
