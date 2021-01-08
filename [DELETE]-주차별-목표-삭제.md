@@ -47,7 +47,7 @@ Content-Type: application/json
 {
     "status": 304,
     "success": false,
-    "message": "서버 내부 에러"
+    "message": "목표 삭제 실패"
 }
 ```
 
