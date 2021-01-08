@@ -23,7 +23,7 @@ Content-Type: application/json
 | -------------- | ------------------------------------------------ | ------ |-------- | ---------- |
 | title | 기록 제목 | String |-|-|
 | detail | 기록에 대한 상세 설명 | String |-|-|
-| satisfaction | 기록에 대한 만족도 | String |-|-|
+| satisfaction | 기록에 대한 만족도 | Integer |-|-|
 
 ```json
 {
