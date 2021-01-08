@@ -41,6 +41,15 @@ Content-Type: application/json
     "message": "필요한 값이 없습니다."
 }
 ```
+- 삭제 실패
+
+```json
+{
+    "status": 304,
+    "success": false,
+    "message": "서버 내부 에러"
+}
+```
 
 - 서버 내부 에러
 
