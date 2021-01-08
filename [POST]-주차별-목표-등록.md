@@ -29,7 +29,7 @@ Content-Type: application/json
 
 ```json
 {
-    "startDate": "1610031600000"
+    "startDate": "1610031600000",
     "totalKeywordId": "1",
     "goal" : "열정가득하게 참여하기"
 } 
