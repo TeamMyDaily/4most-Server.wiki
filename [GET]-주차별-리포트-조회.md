@@ -32,7 +32,7 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "data": {
+    "data": {    
                 "열정": {
                     "weekGoal": "유노윤호 영상보고 감상문 쓰기",
                     "taskCnt": 1,
@@ -52,8 +52,7 @@ Content-Type: application/json
                     "weekGoal": "블로그 포스트 1개 이상 퍼블리싱하기",
                     "taskCnt": 2,
                     "taskSatisAvg": "4.0"
-                 },
-
+                 }
         }
 }
 ```
