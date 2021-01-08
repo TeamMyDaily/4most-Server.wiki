@@ -32,32 +32,29 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "data": [
-        {
-            "keywordName": "열정",
-            "weekGoal": "유노윤호 영상보고 감상문 쓰기",
-            "taskCnt": 1,
-            "taskSatisAvg": "4.0"
-        },
-        {
-            "keywordName": "선한영향력",
-            "weekGoal": "거짓말치지 않고 선하게 살기",
-            "taskCnt": 3,
-            "taskSatisAvg": "3.0"
-        },
-        {
-            "keywordName": "경청",
-            "weekGoal": "PM님 말씀하실 때 가위춤추지 않기",
-            "taskCnt": 1,
-            "taskSatisAvg": "5.0"
-        },
-        {
-            "keywordName": "아웃풋",
-            "weekGoal": "블로그 포스트 1개 이상 퍼블리싱하기",
-            "taskCnt": 2,
-            "taskSatisAvg": "4.0"
+    "data": {
+                "열정": {
+                    "weekGoal": "유노윤호 영상보고 감상문 쓰기",
+                    "taskCnt": 1,
+                    "taskSatisAvg": "4.0"
+                },
+                "선한영향력": {
+                    "weekGoal": "거짓말치지 않고 선하게 살기",
+                    "taskCnt": 3,
+                    "taskSatisAvg": "3.0"
+                },
+                "경청": {
+                    "weekGoal": "PM님 말씀하실 때 가위춤추지 않기",
+                    "taskCnt": 1,
+                    "taskSatisAvg": "5.0"
+                 },
+                "아웃풋": {
+                    "weekGoal": "블로그 포스트 1개 이상 퍼블리싱하기",
+                    "taskCnt": 2,
+                    "taskSatisAvg": "4.0"
+                 },
+
         }
-    ]
 }
 ```
 
