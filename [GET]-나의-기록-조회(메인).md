@@ -1,6 +1,6 @@
 | 메소드 | 경로               | 짧은 설명                    |
 | ------ | ------------------ | ---------------------------- |
-| POST   | /tasks | 사용자별 등록한 키워드들에 대한 기록을 조회할 수 있는 메인페이지입니다. |
+| GET   | /tasks | 사용자별 등록한 키워드들에 대한 기록을 조회할 수 있는 메인페이지입니다. |
 
 ## 뷰 캡처
 
@@ -37,6 +37,7 @@ Content-Type: application/json
     "message": "테스크 전체 조회 성공",
     "data": [
         {
+            "TotalKeywordId": 1,
             "priority": 1,
             "name": "아웃풋",
             "tasks": [
@@ -55,6 +56,7 @@ Content-Type: application/json
             ]
         },
         {
+            "TotalKeywordId": 2,
             "priority": 2,
             "name": "열정",
             "tasks": [
@@ -64,11 +66,13 @@ Content-Type: application/json
             ]
         },
         {
+            "TotalKeywordId": 3,
             "priority": 3,
             "name": "선한영향력",
             "tasks": []
         },
         {
+            "TotalKeywordId": 4,
             "priority": 4,
             "name": "경청",
             "tasks": [
