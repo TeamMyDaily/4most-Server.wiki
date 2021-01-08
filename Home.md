@@ -7,9 +7,9 @@
 | POST   | [로그인](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8) | 최예진 |○|
 | POST   | [비밀번호 변경](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD) | 윤가영 ||
 | POST   | [현재 비밀번호 일치여부](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%98%84%EC%9E%AC-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%9D%BC%EC%B9%98%EC%97%AC%EB%B6%80) | 윤가영 |○|
-| DELETE | [회원탈퇴](https://github.com/TeamMyDaily/4most-Server/wiki/%5BDELETE%5D-%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4) | 윤가영 ||
+| DELETE | [회원탈퇴](https://github.com/TeamMyDaily/4most-Server/wiki/%5BDELETE%5D-%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4) | 윤가영 |○|
 | POST   | [키워드 선택](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%84%A0%ED%83%9D) | 최예진 |○|
-| POST   | [키워드 추가]()                                              | 최예진 |○|
+| POST   | [키워드 추가](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%B6%94%EA%B0%80)                                              | 최예진 |○|
 | DELETE | [사용자 키워드 삭제](https://github.com/TeamMyDaily/4most-Server/wiki/%5BDELETE%5D-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%82%AD%EC%A0%9C) | 윤가영 |○|
 | POST   | [키워드 우선순위 등록(수정)](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84-%EB%93%B1%EB%A1%9D(%EC%88%98%EC%A0%95)) | 최예진 |○|
 | POST   | [키워드 정의 등록](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%A0%95%EC%9D%98-%EB%93%B1%EB%A1%9D) | 최예진 |○|
