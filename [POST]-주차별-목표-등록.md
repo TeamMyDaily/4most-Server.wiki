@@ -23,13 +23,13 @@ Content-Type: application/json
 
 | key            | 설명                                             | 타입   | 형식 | 예시 |
 | -------------- | ------------------------------------------------ | ----------- | ---- | ---- |
-| startDate | 해당 주차의 시작 날짜 | String | 유닉스 시간(밀리초 단위) | 1610031600000 |
+| startDate | 해당 주차의 시작 날짜 | Long | 유닉스 시간(밀리초 단위) | 1610031600000 |
 | totalKeywordId | 해당 주차의 키워드 중 목표를 등록하고자 하는 것의 totalKeywordId | String | 숫자 | 1    |
 | goal | 등록 할 목표 내용 | String |- | -   |
 
 ```json
 {
-    "startDate": "1610031600000",
+    "startDate": 1610031600000,
     "totalKeywordId": "1",
     "goal" : "열정가득하게 참여하기"
 } 
