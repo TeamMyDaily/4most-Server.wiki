@@ -23,8 +23,8 @@ Content-Type: application/json
 
 | key   | 설명                    | 타입   |
 | ----- | ----------------------- | ------ |
-| start | 해당 주차의 시작 날짜   | String |
-| end   | 해당 주차의 마지막 날짜 | String |
+| start | 해당 주차의 시작 날짜   | Number |
+| end   | 해당 주차의 마지막 날짜 | Number |
 
 
 
