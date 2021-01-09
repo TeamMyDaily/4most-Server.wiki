@@ -42,6 +42,7 @@ Content-Type: application/json
     "success": true,
     "message": "목표 조회 성공",
     "data": {
+        "notSetGoalCount": 0,
         "count": 4,
         "keywords": [
              {
