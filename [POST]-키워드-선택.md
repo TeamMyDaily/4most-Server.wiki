@@ -39,28 +39,24 @@ Content-Type: application/json
     "message": "키워드 설정 완료",
     "data": [
         {
-            "priority": -1,
-            "date": "2021-01-06T08:28:09.793Z",
-            "id": 9,
-            "TotalKeywordId": 18
+            "date": "2021-01-10T11:36:17.604Z",
+            "id": 1,
+            "TotalKeywordId": 1
         },
         {
-            "priority": -1,
-            "date": "2021-01-06T08:28:09.793Z",
-            "id": 10,
-            "TotalKeywordId": 19
+            "date": "2021-01-10T11:36:17.604Z",
+            "id": 2,
+            "TotalKeywordId": 2
         },
         {
-            "priority": -1,
-            "date": "2021-01-06T08:28:09.793Z",
-            "id": 11,
-            "TotalKeywordId": 20
+            "date": "2021-01-10T11:36:17.604Z",
+            "id": 3,
+            "TotalKeywordId": 3
         },
         {
-            "priority": -1,
-            "date": "2021-01-06T08:28:09.793Z",
-            "id": 12,
-            "TotalKeywordId": 21
+            "date": "2021-01-10T11:36:17.604Z",
+            "id": 4,
+            "TotalKeywordId": 4
         }
     ]
 }
