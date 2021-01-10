@@ -47,21 +47,18 @@ Content-Type: application/json
 }
 ```
 
- - 회고를 이미 작성한 경우
+ - 해당 주차 회고가 이미 등록되어있는 경우
 ```json
 {
     "status": 200,
     "success": true,
-    "message": "주차별 리뷰 조회 성공",
+    "message": "주차별 회고 조회 성공",
     "data": {
         "isWritten": true,
         "review": {
-            "id": 1,
-            "UserId": 1,
-            "date": "2021-01-03T00:00:00.000Z",
-            "good": "좋았다",
-            "bad": "나빴다",
-            "next": "다음엔 이렇게 살아야지"
+            "good": "포모스트를 다운받아서 회고를 시작한 것!",
+            "bad": "이번 주에 너무 늦게 잤다.",
+            "next": "나는 포모스트의 회고왕이 될거얌"
         }
     }
 }
