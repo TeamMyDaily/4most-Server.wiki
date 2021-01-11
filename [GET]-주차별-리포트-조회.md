@@ -34,7 +34,7 @@ Content-Type: application/json
     "success": true,
     "data": {
         "keywordsExist": true,
-        "result": {
+        "result": [
             "열정": {
                 "weekGoal": "열정가득하게 참여하기",
                 "taskCnt": 1,
@@ -49,7 +49,7 @@ Content-Type: application/json
                 "taskCnt": 4,
                 "taskSatisAvg": "3.8"
             }
-        }
+        ]
     }
 }
 ```
