@@ -21,39 +21,48 @@ Content-Type: application/json
 | key   | 설명                    | 타입   |
 | ----- | ----------------------- | ------ |
 | start | 해당 주차의 시작 날짜의 밀리초 변환 값   | Long |
-| end   | 해당 주차의 마지막 날짜의 밀리초 변환 값 | Long |
+| end   | 다음 주차의 시작 날짜의 밀리초 변환 값 | Long |
 
 
 ## 응답 바디
 
 ### 성공
+- 해당 주차의 기록이 존재하는 경우
+```json
+{
+    "status": 200,
+    "success": true,
+    "data": {
+        "keywordsExist": true,
+        "result": {
+            "열정": {
+                "weekGoal": "열정가득하게 참여하기",
+                "taskCnt": 1,
+                "taskSatisAvg": "4.0"
+            },
+            "아웃풋": {
+                "taskCnt": 4,
+                "taskSatisAvg": "4.3"
+            },
+            "경청": {
+                "weekGoal": "PM님 말씀하실때 가위춤 추지 않기",
+                "taskCnt": 4,
+                "taskSatisAvg": "3.8"
+            }
+        }
+    }
+}
+```
+
+- 해당 주차의 기록이 존재하지 않는 경우
 
 ```json
 {
     "status": 200,
     "success": true,
-    "data": {    
-                "열정": {
-                    "weekGoal": "유노윤호 영상보고 감상문 쓰기",
-                    "taskCnt": 1,
-                    "taskSatisAvg": "4.0"
-                },
-                "선한영향력": {
-                    "weekGoal": "거짓말치지 않고 선하게 살기",
-                    "taskCnt": 3,
-                    "taskSatisAvg": "3.0"
-                },
-                "경청": {
-                    "weekGoal": "PM님 말씀하실 때 가위춤추지 않기",
-                    "taskCnt": 1,
-                    "taskSatisAvg": "5.0"
-                 },
-                "아웃풋": {
-                    "weekGoal": "블로그 포스트 1개 이상 퍼블리싱하기",
-                    "taskCnt": 2,
-                    "taskSatisAvg": "4.0"
-                 }
-        }
+    "data": {
+        "keywordsExist": false
+    }
 }
 ```
 
