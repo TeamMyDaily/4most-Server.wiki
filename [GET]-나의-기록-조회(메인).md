@@ -35,7 +35,7 @@ Content-Type: application/json
     "status": 200,
     "success": true,
     "message": "테스크 전체 조회 성공",
-    "data": [
+    "data": {
         "keywordsExist": true,
         "result": [
             {
@@ -95,11 +95,11 @@ Content-Type: application/json
                         "id": 8,
                         "title": "아티클 5개 이상 읽기",
                     }
-
                 ]
             }
         ]
     }
+}
 ```
 - 해당 날짜에 선택된 키워드가 없는 경우
 ```json
