@@ -37,7 +37,7 @@ Content-Type: application/json
     "message": "테스크 전체 조회 성공",
     "data": [
         "keywordsExist": true,
-        "result" : [
+        "result": [
             {
                 "TotalKeywordId": 1,
                 "priority": 1,
