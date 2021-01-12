@@ -82,6 +82,17 @@ Content-Type: application/json
     }
 }
 ```
+- 해당 날짜에 선택된 키워드가 없는 경우
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "설정된 키워드 없음",
+    "data": {
+        "keywordsExist": false
+    }
+}
+```
 ---
 
 ### 실패
