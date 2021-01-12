@@ -1,13 +1,13 @@
 
 | 메소드 | 경로            | 짧은 설명             |
 | ------ | --------------- | --------------------- |
-| POST   | /users/password | 비밀번호를 변경합니다 |
+| POST   | /users/newPassword | 비밀번호를 변경합니다 |
 
 ## 뷰 캡처
 
-<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%20%EB%B3%80%EA%B2%BD_%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EB%B3%80%EA%B2%BDPOST.jpg?raw=true" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/MyPage/public/img/views/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EB%B3%80%EA%B2%BD%ED%99%95%EC%9D%B8.jpg" width="20%">
 
-
+- 변경 완료 버튼을 누르면 통신
 
 ## 요청 헤더
 
@@ -21,9 +21,10 @@ Content-Type: application/json
 
 ## 요청 바디
 
-| key      | 설명            | 타입   | 비고 |
-| -------- | --------------- | ------ | ---- |
-| password | 입력한 비밀번호 | String |      |
+| key      | 설명            | 타입   |
+| -------- | --------------- | ------ |
+| password | 원래 비밀번호 | String |
+| newPassword | 바꾸고자 하는 비밀번호 |String |
 
 
 
@@ -40,6 +41,14 @@ Content-Type: application/json
 ```
 
 ### 실패
+- 비밀번호 불일치
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "비밀번호가 일치하지 않습니다"
+}
+```
 
 - 입력값에 NULL VALUE
 
