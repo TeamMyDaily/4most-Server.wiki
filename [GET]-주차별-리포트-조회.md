@@ -36,17 +36,20 @@ Content-Type: application/json
         "keywordsExist": true,
         "result": [
             {
+                "totalKeywordId": 17,
                 "keyword": "열정",
                 "weekGoal": "열정가득하게 참여하기",
                 "taskCnt": 2,
                 "taskSatisAvg": "3.5"
             },
             {
+                "totalKeywordId": 18,
                 "keyword": "아웃풋",
                 "taskCnt": 3,
                 "taskSatisAvg": "4.0"
             },
             {
+                "totalKeywordId": 19,
                 "keyword": "경청",
                 "weekGoal": "PM님 말씀하실때 가위춤 추지 않기",
                 "taskCnt": 7,
