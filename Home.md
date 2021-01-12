@@ -26,6 +26,6 @@
 | GET    | [주차별 리포트 조회](https://github.com/TeamMyDaily/4most-Server/wiki/%5BGET%5D-%EC%A3%BC%EC%B0%A8%EB%B3%84-%EB%A6%AC%ED%8F%AC%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | 윤가영 |○|
 | POST   | [키워드별 리포트 조회](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%82%A4%EC%9B%8C%EB%93%9C%EB%B3%84-%EB%A6%AC%ED%8F%AC%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | 윤가영 |○|
 | GET    | [주차별 회고 조회](https://github.com/TeamMyDaily/4most-Server/wiki/%5BGET%5D-%EC%A3%BC%EC%B0%A8%EB%B3%84-%ED%9A%8C%EA%B3%A0-%EC%A1%B0%ED%9A%8C) | 윤가영 |○|
-| POST   | [주차별 회고 생성](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EC%A3%BC%EC%B0%A8%EB%B3%84-%ED%9A%8C%EA%B3%A0-%EC%83%9D%EC%84%B1) | 윤가영 |○|
+| POST   | [주차별 회고 등록](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EC%A3%BC%EC%B0%A8%EB%B3%84-%ED%9A%8C%EA%B3%A0-%EB%93%B1%EB%A1%9D) | 윤가영 |○|
 | GET    | [마이페이지](https://github.com/TeamMyDaily/4most-Server/wiki/%5BGET%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80) | 윤가영 |○|
 
