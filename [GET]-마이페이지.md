@@ -5,7 +5,7 @@
 
 ## 뷰 캡처
 
-<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80GET.jpg?raw=true" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/Review/public/img/views/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80new.jpg" width="20%">
 
 
 
@@ -31,7 +31,7 @@ Content-Type: application/json
     "success": true,
     "message": "마이페이지 조회 성공",
     "data": {
-        "userName": "윤가영",
+        "userName": "엄석준",
         "keywords": [
             "아웃풋",
             "열정",
