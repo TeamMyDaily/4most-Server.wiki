@@ -32,10 +32,10 @@ Content-Type: application/json
     "message": "마이페이지 기록키워드 조회 성공",
     "data": {
         "keywords": [
-            "쫄갈비",
-            "고구마",
-            "매워",
-            "꾸준함"
+            "아웃풋",
+            "열정",
+            "선한영향력",
+            "경청"
         ]
     }
 }
