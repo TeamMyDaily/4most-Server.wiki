@@ -1,7 +1,7 @@
 
 | 메소드 | 경로   | 짧은 설명                                                    |
 | ------ | ------ | ------------------------------------------------------------ |
-| GET    | /keywords/taskKeyword | 로그인 돼있는 사용자가 현재 선택한 키워드를 우선 순위 순으로 가져옵니다. |
+| GET    | /keywords/taskKeyword | 로그인 돼있는 사용자가 현재 선택한 키워드 아이디와 이름을 우선 순위 순으로 가져옵니다. |
 
 ## 뷰 캡처
 
@@ -32,10 +32,22 @@ Content-Type: application/json
     "message": "마이페이지 기록키워드 조회 성공",
     "data": {
         "keywords": [
-            "아웃풋",
-            "열정",
-            "선한영향력",
-            "경청"
+            {
+                "totalKeywordId": 132,
+                "name": "아웃풋"
+            },
+            {
+                "totalKeywordId": 135,
+                "name": "열정"
+            },
+            {
+                "totalKeywordId": 134,
+                "name": "선한영향력"
+            },
+            {
+                "totalKeywordId": 133,
+                "name": "경청"
+            }
         ]
     }
 }
