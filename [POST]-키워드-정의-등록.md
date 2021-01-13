@@ -43,7 +43,7 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "message": "키워드 정의 완료",
+    "message": "키워드 정의 등록 완료",
 }
 ```
 
@@ -65,6 +65,6 @@ Content-Type: application/json
 {
     "status": 500,
     "success": false,
-    "message": "서버 내부 에러"
+    "message": "키워드 정의 등록 실패"
 }
 ```
