@@ -34,22 +34,27 @@ Content-Type: application/json
     "message": "마이페이지 키워드 리스트 조회 성공",
     "data": [
         {
+            "totalKeywordId": 1,  
             "isSelected": true,
             "name": "아웃풋"
         },
         {
+            "totalKeywordId": 2,
             "isSelected": true,
             "name": "선한영향력"
         },
         {
+            "totalKeywordId": 3,
             "isSelected": true,
             "name": "열정"
         },
         {
+            "totalKeywordId": 4,
             "isSelected": true,
             "name": "경청"
         },
         {
+            "totalKeywordId": 5,
             "isSelected": false,
             "name": "진정성"
         }
