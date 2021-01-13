@@ -55,6 +55,7 @@ Content-Type: application/json
 }
 ```
 - 삭제 되지 않은 경우
+```json
 {
     "status": 304,
     "success": false,
