@@ -65,6 +65,6 @@ Content-Type: application/json
 {
     "status": 500,
     "success": false,
-    "message": "키워드 정의 등록 실패"
+    "message": "서버 내부 오류"
 }
 ```
