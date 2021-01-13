@@ -23,30 +23,14 @@ Content-Type: application/json
 
 | key      | 설명                                                         | 타입    |
 | -------- | ------------------------------------------------------------ | ------- |
-| keywords | 각각의 키워드이름과 원하는 정의를 프로퍼티로 가지는 객체를 원소로 갖는 배열 | 배열    |
 | name     | 키워드 이름                                                  | String  |
 | definition | 키워드에 대한 정의                                           | String |
 
 ```json
 {
-    "keywords": [
-        {
-            "name": "아웃풋",
-            "definition": "아웃풋에 대한 정의"
-        },
-        {
-            "name": "열정",
-            "definition": "열정에 대한 정의"
-        },
-        {
-            "name": "선한영향력",
-            "definition": "선한영향력에 대한 정의"
-        },
-        {
-            "name": "경청",
-            "definition": "경청에 대한 정의"
-        }
-    ]
+   "name": "아웃풋",
+   "definition": "아웃풋에 대한 정의"
+}
 ```
 
 
