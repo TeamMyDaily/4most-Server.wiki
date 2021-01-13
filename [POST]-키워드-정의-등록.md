@@ -28,8 +28,8 @@ Content-Type: application/json
 
 ```json
 {
-   "name": "아웃풋",
-   "definition": "아웃풋에 대한 정의"
+   "name": "열정",
+   "definition": "열정에 대한 정의"
 }
 ```
 
