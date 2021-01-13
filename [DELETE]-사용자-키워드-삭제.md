@@ -28,7 +28,7 @@ Content-Type: application/json
 
 ```json
 {
-    "keywords": ["돈","PM"]
+    "name": "돈"
 }
 ```
 
@@ -53,6 +53,14 @@ Content-Type: application/json
     "status": 400,
     "success": false,
     "message": "필요한 값이 없습니다."
+}
+```
+- 삭제 실패
+```json
+{
+    "status": 304,
+    "success": false,
+    "message": "키워드 삭제 실패"
 }
 ```
 
