@@ -33,6 +33,8 @@ Content-Type: application/json
 
 ### 성공
 
+- 해당 주에 목표가 설정돼있는 경우
+
 ```json
 {
     "status": 200,
@@ -40,6 +42,7 @@ Content-Type: application/json
     "message": "리포트 > 키워드별 조회 성공",
     "data": {
         "keywordName": "아웃풋",
+        "goalExist": true,
         "goal": "블로그 포스팅 1개",
         "isGoalCompleted": true,
         "tasks": [
@@ -59,6 +62,40 @@ Content-Type: application/json
                 "taskId": 8,
                 "title": "아티클 리뷰하기",
                 "date": "2021-01-03T00:00:00.000Z",
+                "satisfaction": 3
+            }
+        ]
+    }
+}
+```
+
+- 해당 주에 목표가 설정돼있지 않은 경우
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "리포트 > 키워드별 조회 성공",
+    "data": {
+        "keywordName": "열정",
+        "goalExist": false,
+        "tasks": [
+            {
+                "taskId": 22,
+                "title": "일주일 계획 세우기",
+                "date": "2021-01-11T04:20:30.000Z",
+                "satisfaction": 3
+            },
+            {
+                "taskId": 25,
+                "title": "대외활동 접수하기",
+                "date": "2021-01-11T04:28:01.000Z",
+                "satisfaction": 3
+            },
+            {
+                "taskId": 54,
+                "title": "놀 땐 놀기",
+                "date": "2021-01-13T12:35:53.000Z",
                 "satisfaction": 3
             }
         ]
