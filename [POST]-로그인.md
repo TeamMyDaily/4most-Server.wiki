@@ -34,6 +34,8 @@ Content-Type: application/json
     "success": true,
     "message": "로그인 성공",
     "data": {
+        "userName": "엄석준",
+        "email": "4most201226@gmail.com",
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywibmFtZSI6Iu2Zjeq4uOuPmSIsImlhdCI6MTYwOTkxODM4NiwiZXhwIjoxNjEwNTIzMTg2LCJpc3MiOiJjeWoifQ.KPWkje_6UmfSmwbiEqTbwibjFRo6-qoDez8uwYe-q_0",
         "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywibmFtZSI6Iu2Zjeq4uOuPmSIsImlhdCI6MTYwOTkxODM4NiwiZXhwIjoxNjEwNTIzMTg2LCJpc3MiOiJjeWoifQ.KPWkje_6UmfSmwbiEqTbwibjFRo6-qoDez8uwYe-q_0"
     }
