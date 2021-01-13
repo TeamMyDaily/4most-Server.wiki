@@ -6,7 +6,7 @@
 
 ## 뷰 캡처
 
-<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80_%ED%82%A4%EC%9B%8C%EB%93%9CDELETE.jpg?raw=true" width="20%">
+<img src="https://github.com/TeamMyDaily/4most-Server/blob/test/public/img/views/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80_%ED%82%A4%EC%9B%8C%EB%93%9C%20%EC%82%AD%EC%A0%9C.jpg?raw=true" width="20%">
 
 
 
@@ -24,11 +24,11 @@ Content-Type: application/json
 
 | key  | 설명        | 타입   |
 | ---- | ----------- | ------ |
-| keywords | 삭제할 키워드들을 객체로 담고 있는 배열입니다. | String |
+| totalKeywordId | 삭제할 키워드의 totalKeywordId | Integer |
 
 ```json
 {
-    "name": "돈"
+    "totalKeywordId": 1
 }
 ```
 
