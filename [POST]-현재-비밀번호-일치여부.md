@@ -5,7 +5,7 @@
 
 ## 뷰 캡처
 
-<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/MyPage/public/img/views/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%EB%B3%80%EA%B2%BD%ED%99%95%EC%9D%B8.jpg" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/38a4f1a651069bf93abf0d5a174b6cbb195648ae/public/img/wiki/post_checkPassword.svg" width="50%">
 
 - 확인 버튼을 눌렀을 때 통신
 
