@@ -5,7 +5,7 @@
 
 ## 뷰 캡처
 
-<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/test/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C%EC%A0%95%EC%9D%98GET.jpg" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/6df089236e90607ccb4a48ba81a7844478b3083d/public/img/wiki/get_keywordDefinition.svg" width="50%">
 
 
 
