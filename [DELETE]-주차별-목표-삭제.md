@@ -5,7 +5,7 @@
 
 ## 뷰 캡처
 
-<img src="https://github.com/TeamMyDaily/4most-Server/blob/dev/public/img/views/%EB%AA%A9%ED%91%9C%EC%84%A4%EC%A0%95_%EC%82%AD%EC%A0%9C.jpg?raw=true" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/48b27fd4c171fa675cb3bea089cd5917c20054f8/public/img/wiki/delete_weekGoal.svg" width="20%">
 
 ## 요청 헤더
 
