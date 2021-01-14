@@ -5,7 +5,7 @@
 
 ## 뷰 캡처
 
-<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%8F%89%EA%B0%80%20%EB%B0%8F%20%ED%9A%8C%EA%B3%A0_%ED%82%A4%EC%9B%8C%EB%93%9C%EC%83%81%EC%84%B8.jpg?raw=true" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/48b27fd4c171fa675cb3bea089cd5917c20054f8/public/img/wiki/get_reportDetail.svg" width="80%">
 
 ## 요청 헤더
 
