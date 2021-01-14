@@ -4,8 +4,7 @@
 | POST   | /keywords/definition | 선택한 키워드에 대하여 사용자가 작성한 정의를 등록합니다. |
 
 ## 뷰 캡처
-<img src="https://github.com/TeamMyDaily/4most-Server/blob/test/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%ED%82%A4%EC%9B%8C%EB%93%9C%EC%A0%95%EC%9D%98.png?raw=true" width="20%">
-<img src="https://github.com/TeamMyDaily/4most-Server/blob/test/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%ED%82%A4%EC%9B%8C%EB%93%9C%20%EC%A0%95%EC%9D%98(2).png?raw=true" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/38a4f1a651069bf93abf0d5a174b6cbb195648ae/public/img/wiki/get_keywordDefinition.svg" width="50%">
 
 ## 요청 헤더
 
