@@ -6,7 +6,7 @@
 
 ## 뷰 캡처
 
-<img src="https://github.com/TeamMyDaily/4most-Server/blob/dev/public/img/views/%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4_DELETE.jpg?raw=true" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/38a4f1a651069bf93abf0d5a174b6cbb195648ae/public/img/wiki/delete_user.svg" width="20%">
 
 
 
