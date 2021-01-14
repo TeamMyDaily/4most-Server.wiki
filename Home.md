@@ -5,6 +5,7 @@
 | ------ | ------------------------------------------------------------ | ------ |-------|
 | POST   | [회원가입](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85) | 최예진 |○|
 | POST   | [로그인](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8) | 최예진 |○|
+| POST   | [닉네임 변경](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%88%98%EC%A0%95) | 윤가영 |○|
 | POST   | [비밀번호 변경](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EB%B3%80%EA%B2%BD) | 윤가영 |○|
 | POST   | [현재 비밀번호 일치여부](https://github.com/TeamMyDaily/4most-Server/wiki/%5BPOST%5D-%ED%98%84%EC%9E%AC-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%9D%BC%EC%B9%98%EC%97%AC%EB%B6%80) | 윤가영 |○|
 | DELETE | [회원탈퇴](https://github.com/TeamMyDaily/4most-Server/wiki/%5BDELETE%5D-%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4) | 윤가영 |○|
