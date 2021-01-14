@@ -50,7 +50,7 @@ Content-Type: application/json
 }
 ```
 
-- 사용자가 이전에 키워드 정의를 등록하지 않았을 경우
+- 사용자가 이전에 키워드 정의를 등록하지 않았을 경우: 빈 문자열
 
 ```json
 {
@@ -58,7 +58,8 @@ Content-Type: application/json
     "success": true,
     "message": "키워드 정의 조회 성공",
     "data": {
-        "isWritten": false
+        "isWritten": false,
+        "definition": ""
     }
 }
 ```
