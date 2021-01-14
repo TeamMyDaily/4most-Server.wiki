@@ -5,7 +5,7 @@
 
 ## 뷰 캡처
 
-<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%8F%89%EA%B0%80%EB%B0%8F%20%ED%9A%8C%EA%B3%A0_%ED%9A%8C%EA%B3%A0GET.jpg?raw=true" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/48b27fd4c171fa675cb3bea089cd5917c20054f8/public/img/wiki/get_review.svg" width="50%">
 
 👉🏻 입력되지 않았을 경우 기본 화면
 
