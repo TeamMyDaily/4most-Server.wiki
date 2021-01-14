@@ -45,20 +45,20 @@ Content-Type: application/json
                 "tasks": [
                     {
                         "id": 1,
-                         "title": "IT 기술에 관한 아티클 정리하기",
+                         "title": "IT 기술에 관한 아티클 정리하기"
                     },
                     {
                         "id": 2,
-                        "title": "글감 수집하기",
+                        "title": "글감 수집하기"
                     },
                     {
                         "id": 3,
-                        "title": "아티클 5개 이상 읽기",
+                        "title": "아티클 5개 이상 읽기"
                     },
                     {
                         "id": 4,
-                        "title": "브런치 개설 하기",
-                    },
+                        "title": "브런치 개설 하기"
+                    }
                 ]
             },
             {
@@ -68,7 +68,7 @@ Content-Type: application/json
                 "tasks": [
                     {
                         "id": 5,
-                       "title": "IT 기술에 관한 아티클 정리하기,
+                       "title": "IT 기술에 관한 아티클 정리하기"
                     }
                 ]
             },
@@ -85,30 +85,19 @@ Content-Type: application/json
                 "tasks": [
                     {
                         "id": 6,
-                        "title": "IT 기술에 관한 아티클 정리하기",
+                        "title": "IT 기술에 관한 아티클 정리하기"
                     },
                     {
                         "id": 7,
-                        "title": "글감 수집하기",
+                        "title": "글감 수집하기"
                     },
                     {
                         "id": 8,
-                        "title": "아티클 5개 이상 읽기",
+                        "title": "아티클 5개 이상 읽기"
                     }
                 ]
             }
         ]
-    }
-}
-```
-- 해당 날짜에 선택된 키워드가 없는 경우
-```json
-{
-    "status": 200,
-    "success": true,
-    "message": "설정된 키워드 없음",
-    "data": {
-        "keywordsExist": false
     }
 }
 ```
