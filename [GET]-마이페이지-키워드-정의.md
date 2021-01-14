@@ -59,6 +59,7 @@ Content-Type: application/json
     "message": "키워드 정의 조회 성공",
     "data": {
         "isWritten": false,
+        "name: "아웃풋"
         "definition": ""
     }
 }
