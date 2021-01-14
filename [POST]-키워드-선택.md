@@ -4,7 +4,7 @@
 | POST   | /keywords | 사용자가 선택한 키워드들을 DB에 저장합니다. |
 
 ## 뷰 캡처
-<img src="https://github.com/TeamMyDaily/MyDaily_Server/blob/dev/public/img/views/%ED%82%A4%EC%9B%8C%EB%93%9C_%ED%82%A4%EC%9B%8C%EB%93%9C%EC%84%A0%ED%83%9D.png?raw=true" width="20%">
+<img src="https://raw.githubusercontent.com/TeamMyDaily/4most-Server/38a4f1a651069bf93abf0d5a174b6cbb195648ae/public/img/wiki/selectKeyword_post.svg" width="50%">
 
 ## 요청 헤더
 
