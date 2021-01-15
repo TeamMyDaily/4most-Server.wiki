@@ -41,8 +41,10 @@ Content-Type: application/json
     "success": true,
     "message": "리포트 > 키워드별 조회 성공",
     "data": {
+        "totalKeywordId": 17,
         "keywordName": "아웃풋",
         "goalExist": true,
+        "weekGoalId": 14,
         "goal": "블로그 포스팅 1개",
         "isGoalCompleted": true,
         "tasks": [
@@ -77,6 +79,7 @@ Content-Type: application/json
     "success": true,
     "message": "리포트 > 키워드별 조회 성공",
     "data": {
+        "totalKeywordId": 17,
         "keywordName": "열정",
         "goalExist": false,
         "tasks": [
