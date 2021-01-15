@@ -36,6 +36,7 @@ Content-Type: application/json
     "data": {
         "userName": "엄석준",
         "email": "4most201226@gmail.com",
+        "keywordsExist": true,
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywibmFtZSI6Iu2Zjeq4uOuPmSIsImlhdCI6MTYwOTkxODM4NiwiZXhwIjoxNjEwNTIzMTg2LCJpc3MiOiJjeWoifQ.KPWkje_6UmfSmwbiEqTbwibjFRo6-qoDez8uwYe-q_0",
         "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MywibmFtZSI6Iu2Zjeq4uOuPmSIsImlhdCI6MTYwOTkxODM4NiwiZXhwIjoxNjEwNTIzMTg2LCJpc3MiOiJjeWoifQ.KPWkje_6UmfSmwbiEqTbwibjFRo6-qoDez8uwYe-q_0"
     }
