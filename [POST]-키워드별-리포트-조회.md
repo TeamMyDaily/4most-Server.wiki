@@ -79,7 +79,7 @@ Content-Type: application/json
     "success": true,
     "message": "리포트 > 키워드별 조회 성공",
     "data": {
-        "totalKeywordId": 17,
+        "totalKeywordId": 16,
         "keywordName": "열정",
         "goalExist": false,
         "tasks": [
